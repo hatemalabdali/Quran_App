@@ -1,0 +1,14 @@
+# flutter_native_splash-development.yaml
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/splash_light.png
+  branding: assets/images/brand_white.png
+  color_dark: "#121212"
+  image_dark: assets/images/splash_dark.png
+  branding_dark: assets/images/brand_black.png
+
+  android_12:
+    image: assets/images/splash_light.png
+    icon_background_color: "#ffffff"
+    image_dark: assets/images/splash_dark.png
+    icon_background_color_dark: "#121212"
